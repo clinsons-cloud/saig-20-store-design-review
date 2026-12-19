@@ -1,6 +1,10 @@
 # 20 号 · 武汉过早设计公开评审
 
-下载仓库并打开 index.html，即可查看两张海报、一张菜单和六张图文。点击每张预览下方的链接可打开或保存 SVG 源文件。
+**[打开门店海报和图文系统完整仓库](https://github.com/clinsons-cloud/saig-20-store-design)** · [下载可运行系统](https://github.com/clinsons-cloud/saig-20-store-design/archive/refs/heads/main.zip) · [部署说明](https://github.com/clinsons-cloud/saig-20-store-design/blob/main/DEPLOY.md)
+
+需要实际编辑、保存版本和生成图文时，请下载上方系统。安装 Python 3.9+ 后，在系统目录运行 `sh deploy.sh --open`。在线生成使用部署方提供的赛事凭据，手工制作和导出无需密钥。
+
+本仓库保留示例店设计稿。下载后打开 index.html，即可查看两张海报、一张菜单和六张图文。点击每张预览下方的链接可打开或保存 SVG 源文件。
 
 ## 评审内容
 
